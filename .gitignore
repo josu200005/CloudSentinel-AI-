@@ -1,0 +1,19 @@
+# Node modules
+frontend/node_modules/
+
+# Python
+backend/__pycache__/
+*.pyc
+
+# Environment files
+.env
+
+# VS Code settings
+.vscode/
+
+# Build folders
+dist/
+build/
+
+# Logs
+*.log
